@@ -291,7 +291,7 @@ export const Contact = () => {
             </p>
             <Button variant="outline" className="border-red-300 text-red-700 hover:bg-red-50">
               <Phone className="w-4 h-4 mr-2" />
-              Emergency: +91 7337814748
+              Emergency: +91-7337814748
             </Button>
           </div>
         </div>
