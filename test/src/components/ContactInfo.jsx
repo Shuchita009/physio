@@ -17,7 +17,7 @@ export const ContactInfo = () => {
             </div>
             <div style={{display:'flex',alignItems:'center',gap:10,marginBottom:6}}>
               <Phone/>
-              <span>+919592948779</span>
+              <span>+91 7337814748</span>
             </div>
             <div style={{display:'flex',alignItems:'center',gap:10,marginBottom:10}}>
               <Mail/>
