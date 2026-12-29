@@ -7,9 +7,9 @@ export const contactInfo = {
     pincode: "400050",
     country: "India"
   },
-  phone: "+919592948779",
+  phone: "+917337814748",
   email: "dr.siddharth@example.com",
-  emergency: "+919592948779",
+  emergency: "+917337814748",
   hours: {
     weekday: '6:00 PM - 9:00 PM',
     saturday: '3:00 PM - 9:00 PM',

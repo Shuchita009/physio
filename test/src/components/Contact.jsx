@@ -9,7 +9,7 @@ import { toast } from '../utils/toast';
 // Icons removed from this file; footer moved to ContactInfo component
 import { appointmentsAPI, servicesAPI } from '../services/api';
 // Set the clinic/doctor WhatsApp phone number in international format without + or leading zeros, e.g. '919876543210'
-const WHATSAPP_PHONE = '919592948779';
+const WHATSAPP_PHONE = '917337814748';
 
 export const Contact = () => {
   const [formData, setFormData] = useState({
@@ -258,7 +258,7 @@ export const Contact = () => {
             </p>
             <Button variant="outline" className="border-red-300 text-red-700 hover:bg-red-50">
               <Phone className="w-4 h-4 mr-2" />
-              Emergency: +91 98765 43211
+              Emergency: +91 7337814748
             </Button>
           </div>
         </div> */}
